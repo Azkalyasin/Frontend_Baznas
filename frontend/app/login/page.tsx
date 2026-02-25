@@ -112,11 +112,6 @@ export default function LoginPage() {
                 'Login'
               )}
             </Button>
-
-            <div className="text-center text-xs text-muted-foreground">
-              <p>Username: baznasbatam01</p>
-              <p>Password: baznas01</p>
-            </div>
           </form>
         </CardContent>
       </Card>
